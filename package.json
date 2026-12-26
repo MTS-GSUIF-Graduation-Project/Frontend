@@ -7,8 +7,8 @@
     "prestart": "node scripts/check-startup-hooks.mjs",
     "prebuild": "node scripts/check-startup-hooks.mjs",
     "pretest": "node scripts/check-startup-hooks.mjs",
-    "start": "node init && ng serve",
-    "build": "node init && ng build",
+    "start": "node initiate && ng serve",
+    "build": "node initiate && ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
